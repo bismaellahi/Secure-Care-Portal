@@ -1,0 +1,3 @@
+Import schema.sql using phpMyAdmin > Import.
+The SQL creates a separate database named secure_care_portal.
+It does not alter or delete the old scholarsync database.
